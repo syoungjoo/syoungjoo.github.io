@@ -290,12 +290,12 @@
 
 - name: SAC
   description: Selected Areas in Cryptography
-  year: 2026
-  link: https://sacworkshop.org/SAC26/
+  year: 2027
+  link: https://sacworkshop.org/SAC27/
   dblp: https://dblp.org/db/conf/sacrypt/index.html
-  deadline: ["2026-02-02 23:59", "2026-05-11 23:59"]
-  date: August 26-28
-  place: Ottawa, ON, Canada
+  deadline: ["2027-02-08 23:59", "2027-03-17 23:59"]
+  date: August 23-27
+  place: Victoria, British Columbia, Canada
   tags: [CRYPTO, CONF, CORE-B]
 
 - name: Asiacrypt
@@ -581,12 +581,12 @@
 
 - name: ATC
   description: ACM SIGOPS Annual Technical Conference
-  year: 2026
-  link: https://sigops.org/s/conferences/atc/2026/index.html
+  year: 2027
+  link: https://atc.sigops.org/2027/
   dblp: https://dblp.org/db/conf/usenix/index.html
-  deadline: ["2026-06-10 23:59"]
-  date: November 15-18
-  place: Shatin, Hong Kong
+  deadline: ["2027-01-19 23:59"]
+  date: June 28 - July 1
+  place: Rennes, France
   tags: [SEC, CONF, PRIV, CORE-A]
 
 - name: eCrime
@@ -1264,36 +1264,58 @@
 
 - name: LAST-X
   description: Workshop on LLM Assisted Security and Trust Exploration
-  year: 2026
-  link: https://www.ndss-symposium.org/ndss2026/submissions/cfp-last-x/
+  year: 2027
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-last-x/
   comment: Co-located with NDSS Symposium
   deadline:
-    - "2025-12-10 23:59"
-  date: February 27
-  place: San Diego, California, USA
+    - "2026-12-15 23:59"
+  date: March 22-26
+  place: Seoul, South Korea
   tags: [SEC, SHOP, OTHERS]
 
 - name: USEC
-  description: Symposium on Usable Security and Privacy
-  year: 2026
-  link: https://www.ndss-symposium.org/ndss2026/submissions/cfp-usec/
-  comment: Co-located with NDSS Symposium
+  description: Workshop on Usable Security and Privacy
+  year: 2027
+  link: https://usablesec.github.io/usec27/cfp.html
+  comment: Co-located with IEEE S&P
   deadline:
-    - "2025-12-05 23:59"
-  date: February 27
-  place: San Diego, California, USA
-  tags: [SEC, PRIV, CONF]
+    - "2026-12-18 23:59"
+  date: May 20
+  place: Montreal, Canada
+  tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: PRISM
   description: Workshop on Attack Provenance, Reasoning, and Investigation for Security in the Monitored Environment
-  year: 2026
-  link: https://www.ndss-symposium.org/ndss2026/submissions/cfp-prism/
+  year: 2027
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-prism/
   comment: Co-located with NDSS Symposium
   deadline:
-    - "2025-12-15 23:59"
-  date: February 23
-  place: San Diego, California, USA
+    - "2027-01-08 23:59"
+  date: March 22
+  place: Seoul, South Korea
   tags: [SEC, PRIV, SHOP, OTHERS]
+
+- name: SafeOSE
+  description: Workshop on Security, Privacy, and Trust in Open-Source Ecosystems and Standards
+  year: 2027
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-safeose/
+  comment: Co-located with NDSS Symposium
+  deadline:
+    - "2026-12-10 23:59"
+  date: March 22
+  place: Seoul, South Korea
+  tags: [SEC, PRIV, SHOP, OTHERS]
+
+- name: STALA
+  description: Workshop on Security Testing and Assurance for LLMs and Agents
+  year: 2027
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/
+  comment: Co-located with NDSS Symposium
+  deadline:
+    - "2026-12-11 23:59"
+  date: March 22
+  place: Seoul, South Korea
+  tags: [SEC, SHOP, OTHERS]
 
 - name: WOOT
   description: USENIX WOOT Conference on Offensive Technologies
@@ -1421,13 +1443,13 @@
 
 - name: CPSS
   description: ACM Cyber-Physical System Security Workshop
-  year: 2026
-  link: https://cpss26.github.io/
+  year: 2027
+  link: https://cpss-workshop.github.io/2027/
   comment: Co-located with ACM AsiaCCS
   deadline:
-    - "2026-01-31 23:59"
-  date: June 2
-  place: Bangalore, India
+    - "2027-02-20 23:59"
+  date: July 13
+  place: Macau
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: FL
@@ -2065,12 +2087,12 @@
 
 - name: SAFE-ML
   description: International Workshop on Secure, Accountable, and Verifiable Machine Learning
-  year: 2026
-  link: https://conf.researchr.org/home/icst-2026/safe-ml-2026
+  year: 2027
+  link: https://conf.researchr.org/home/icst-2027/safe-ml-2027
   comment: Co-located with ICST
-  deadline: ["2026-02-27 23:59"]
-  date: May 18 - 22
-  place: Daejeon, South Korea
+  deadline: ["2027-02-04 23:59"]
+  date: May 17 - 21
+  place: San Sebastian, Spain
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: LightSEC
