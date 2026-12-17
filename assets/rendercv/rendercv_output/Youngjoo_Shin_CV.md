@@ -101,7 +101,7 @@ System Security, Microarchitectural Side-channel Attacks, Transient Execution At
 
 Jan 2026
 
-Serin Kim, Taehun and Kim, Youngjoo Shin
+Serin Kim, Taehun Kim, Junbeom, Hur, Seunghee Shin, Youngjoo Shin
 
  (IEEE Access)
 
