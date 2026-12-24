@@ -1,0 +1,24 @@
+biography: |
+  Minchan Seo is an undergraduate intern in the Computer Systems Security Lab at
+  Korea University, advised by Prof. Youngjoo Shin. 
+
+sections:
+  - heading: Education
+    type: timeline
+    items:
+      - { period: "2022 – present", desc: "B.S. in Computer Engineering", where: "Inha University" }
+
+  - heading: Projects & Certifications
+    type: bullets
+    items:
+      - "Nintento Bugboundy"
+      - "V8 분석 프로젝트"
+      - "KOL프로그래밍 언어"
+      - "Vulnerability Assessment for Public Institutions"
+      - "Gidok"
+      - "Haechi - 경량 샌드박스 엔진"
+  - heading: Honors & Awards
+    type: bullets
+    items:
+      - Best of the Best (BoB) 12th
+      - NBB-2947

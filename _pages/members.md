@@ -131,6 +131,29 @@ nav_order: 1
   {% endfor %}
 </div>
 
+<!-- Postdocs -->
+{% if m.postdocs and m.postdocs.size > 0 %}
+<div class="member-group">
+  <h2>Postdoc / Researcher</h2>
+  <div class="member-grid">
+    {% for s in m.postdocs %}
+      <div class="member-card">
+        {% if s.image %}<img class="photo" src="{{ s.image | prepend: '/assets/img/' | relative_url }}" alt="{{ s.name }}">{% endif %}
+        <div class="body">
+          <div class="name">
+            {% assign stu_slug = s.name | downcase | replace: " ", "-" %}
+            <a href="{{ '/members/' | append: stu_slug | append: '/' | relative_url }}">{{ s.name }}</a>
+          </div>
+          {% if s.cohort %}<div class="cohort">{{ s.cohort }} semester</div>{% endif %}
+          {% include member_links.liquid links=s.links exclude="homepage,scholar" %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+
 <!-- Ph.D. Students -->
 {% if m.phd and m.phd.size > 0 %}
 <div class="member-group">

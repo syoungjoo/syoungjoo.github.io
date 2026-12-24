@@ -17,15 +17,15 @@ professor:
       linkedin: https://www.linkedin.com/in/youngjoo-shin-b8b14a55/
       cv:       /assets/rendercv/rendercv_output/Youngjoo_Shin_CV.pdf
 
-phd:
+postdocs:
   - name: Taehun Kim
-    cohort: "45th"
     email: taehunk
     image: members/taehunk.jpg
     interests: System Security, Microarchitectural Side-channel Attacks, Network Security, Binary Analysis
     links:
       homepage: https://sites.google.com/view/ktaehun/
       scholar: https://scholar.google.com/citations?user=0jKNu8kAAAAJ
+phd:
   - name: Chanhee Park
     cohort: "45th"
     email: pch2180
@@ -49,20 +49,6 @@ phd:
       homepage: https://d05004.notion.site/CV-922d7120fd8b46049af096fcb5ac6b57
 
 ms:
-  - name: Serin Kim
-    cohort: "49th"
-    email: se1ynn22
-    image: members/se1ynn22.jpg
-    interests: System Security, Side-channel Attacks
-    links:
-      homepage: https://holly-bush-0cc.notion.site/Se-Lynn-Kim-843ff95c9df941fe9cf12581bd426797
-  - name: Seonghun Park
-    cohort: "49th"
-    email: qkrtjdgns147
-    image: members/qkrtjdgns147.jpg
-    interests: System Security, Binary Analysis, Network Security, AI Security
-    links:
-      homepage: https://www.notion.so/CV-3041246c0cf2802ca179cdeffc8c0c19
   - name: Jeongsu Kim
     cohort: "50th"
     email: integer0132
@@ -127,6 +113,12 @@ undergrad:
     interests: Embedded Systems Security, Side-channel Attacks, IoMT Security
     links:
       homepage: https://www.notion.so/CV-304f5ee55a8a80b1b684fbd8402aaf87
+  - name: Minchan Seo
+    email: smc0478
+    image: members/smc0478.jpg
+    interests: System Security, Microarchitectural Side-channel Attacks
+    links:
+      homepage: https://app.notion.com/p/2e8cd62de6318036b4f9dd21875c0c1a
 
 staff:
   - name: Mihyun Park
@@ -272,6 +264,17 @@ alumni:
     degree: M.S. Course
     cohort: "47th"
     affiliation: PNPSECURE
+  - name: Taehun Kim
+    degree: Ph.D. Course
+    cohort: "47th"
+    affiliation: Korea University
+  - name: Serin Kim
+    degree: M.S. Course
+    cohort: "49th"
+  - name: Seonghun Park
+    degree: M.S. Course
+    cohort: "49th"
+    affiliation: Samsung SDS
   - name: Miok Im
     affiliation: TmaxSoft
   - name: Soojin Kim
