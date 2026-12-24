@@ -20,6 +20,70 @@ kve_portal: https://knvd.krcert.or.kr/
 groups:
   - year: 2026
     items:
+      - id: CVE-2026-145552
+        url: https://nvd.nist.gov/vuln/detail/cve-2026-145552
+        title: Access Control Bypass in ProFTPD (DefaultRoot and Limit)
+        tag: access control bypass
+        reporter: Donghyun Seo
+        category: Binary analysis
+        desc: |
+          ProFTPD through 1.3.9f and 1.3.10rc1 through 1.3.10rc6 contains an access control bypass
+          vulnerability in setup_env() of modules/mod_auth.c. It allows authenticated users to
+          escape DefaultRoot confinement because stale session.chroot_path state persists after
+          a refused anonymous login. Attackers with valid ordinary account credentials can trigger
+          a refused anonymous login, then retry USER/PASS on the same control connection. This
+          lets them read or write files in directories denied by <Limit ALL> DenyAll policies,
+          subject to the account’s operating system permissions.
+
+      - id: CVE-2026-145553
+        url: https://nvd.nist.gov/vuln/detail/cve-2026-145553
+        title: Authentication Bypass in ProFTPD (mod_auth_pam)
+        tag: authentication bypass
+        reporter: Donghyun Seo
+        category: Binary analysis
+        desc: |
+          ProFTPD through 1.3.9f and 1.3.10rc1 through 1.3.10rc6 contains an authentication bypass
+          in mod_auth_pam that ignores authoritative AuthOrder settings for overlong usernames
+          on BSD platforms. Remote users with names exceeding MAXLOGNAME and valid fallback
+          credentials, such as AuthUserFile, can skip mandatory PAM controls and obtain FTP sessions.
+
+      - id: CVE-2026-145554
+        url: https://nvd.nist.gov/vuln/detail/cve-2026-145554
+        title: Authorization Bypass in ProFTPD (OPTS_MLST)
+        tag: authorization bypass
+        reporter: Donghyun Seo
+        category: Binary analysis
+        desc: |
+          ProFTPD through 1.3.9f and 1.3.10rc1 through 1.3.10rc6 contains an authorization bypass
+          vulnerability that allows remote clients to evade <Limit OPTS_MLST> restrictions by
+          directly issuing the internal OPTS_MLST command. Because cmd_loop() dispatches
+          underscore-bearing internal commands and skips the dir_check() in core_opts(),
+          authenticated users can change MLST facts to obtain withheld file owner, group, and
+          permission data.
+
+      - id: CVE-2026-145555
+        url: https://nvd.nist.gov/vuln/detail/cve-2026-145555
+        title: Denial of Service in ProFTPD (TimeoutLogin)
+        tag: dos
+        reporter: Donghyun Seo
+        category: Binary analysis
+        desc: |
+          ProFTPD 1.3.6rc1 through 1.3.9f and 1.3.10rc1 through 1.3.10rc6 contains a login timeout
+          bypass vulnerability in modules/mod_auth.c that allows unauthenticated attackers to evade
+          TimeoutLogin by sending repeated HOST commands. Attackers can periodically switch between
+          name-based virtual hosts to reset the login timer, holding server processes open
+          indefinitely and preventing mod_ban login-timeout events.
+
+      - id: CVE-2026-125492
+        url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125492
+        title: Windows NetBIOS Elevation of Privilege Vulnerability
+        tag: lpe
+        reporter: Chanhee Park
+        category: Binary analysis
+        desc: |
+          Out-of-bounds read in Windows NetBIOS allows an authorized attacker to elevate privileges
+          locally.
+
       - id: CVE-2026-124019
         url: https://nvd.nist.gov/vuln/detail/CVE-2026-124019
         title: VB-Audio VB-CABLE Kernel Driver Out-of-Bounds Write
@@ -39,7 +103,7 @@ groups:
 
       - id: CVE-2026-75882
         url: https://nvd.nist.gov/vuln/detail/CVE-2026-75882
-        title: VB-Audio VB-CABLE Kernel Driver Out-of-Bounds Write
+        title: An improper access control vulnerability in ESET Endpoint Encryption
         tag: information disclosure
         reporter: Chanhee Park, Hojun Lee
         category: Binary analysis
