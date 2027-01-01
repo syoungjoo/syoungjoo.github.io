@@ -89,6 +89,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-supermicro-bmc의-oem-ipmi-명령-처리-구조-복원-및-취약점-분석-received-the-best-paper-award-at-wdsc-2026",
           title: 'Our paper Supermicro BMC의 OEM IPMI 명령 처리 구조 복원 및 취약점 분석...',
           description: "",
+          section: "News",},{id: "news-we-are-recruiting-new-graduate-students-m-s-and-ph-d-for-spring-2027-view-the-announcement-in-korean",
+          title: 'We are recruiting new graduate students (M.S. and Ph.D.) for Spring 2027. View...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
