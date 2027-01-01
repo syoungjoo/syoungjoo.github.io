@@ -176,6 +176,11 @@ latest_posts:
     <h4>Binary Analysis &amp; Fuzzing</h4>
     <p>Static and dynamic program analysis for vulnerability discovery.</p>
   </div>
+  <div class="research-card">
+    <div class="icon"><i class="fa-solid fa-brain"></i></div>
+    <h4>AI Security</h4>
+    <p>LLM-assisted vulnerability analysis and the security of AI models and infrastructure.</p>
+  </div>
 </div>
 
 <!-- NEWS -->

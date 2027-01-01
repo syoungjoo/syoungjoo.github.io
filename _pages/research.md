@@ -58,6 +58,15 @@ Our group builds static and dynamic analyzers, fuzzers, and vulnerability-discov
 - *FuzzyBin: Enhanced Border Binary Identification by Leveraging Fuzzy Hashing Algorithms* — **IEEE Access 2025**
 - *Fuzzing of Embedded Systems: A Survey* — **ACM Computing Surveys 2023**
 
+## AI Security
+
+We apply large language models and other AI techniques to vulnerability analysis of system software, and we study emerging security threats to AI models and the infrastructure that runs them.
+
+*Representative works:*
+- *Vulnerability-Oriented Backward Dependence Analysis of Decompiled Binaries Guided by LLM-Generated Summaries* — **ICTC 2026**
+- *Deep Learning based Detection for Multiple Cache Side-channel Attacks* — **IEEE TIFS 2023**
+- *TIMESLICE-SANDWICH: A GPU Side-channel Attack Exploiting Time-Sliced Scheduling* — **USENIX Security 2026**
+
 ---
 
 Visit the [publications page]({{ '/publications/' | relative_url }}) for the full list of our research outputs.
