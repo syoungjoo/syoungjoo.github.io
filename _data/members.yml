@@ -208,10 +208,6 @@ alumni:
     degree: M.S. Course
     cohort: "42nd"
     affiliation: SGS Korea
-  - name: Wonseok Choi
-    degree: M.S. Course
-    cohort: "43rd"
-    affiliation: Ministry of Defense
   - name: Seokmin Lee
     degree: M.S. Course
     cohort: "43rd"
@@ -224,10 +220,6 @@ alumni:
     degree: M.S. Course
     cohort: "44th"
     affiliation: Samsung Electronics
-  - name: Dummim Lee
-    degree: M.S. Course
-    cohort: "45th"
-    affiliation: Ministry of Defense
   - name: Sangyub Kim
     degree: M.S. Course
     cohort: "45th"
@@ -267,7 +259,7 @@ alumni:
   - name: Taehun Kim
     degree: Ph.D. Course
     cohort: "47th"
-    affiliation: Korea University
+    affiliation: Korea University (Postdoc)
   - name: Serin Kim
     degree: M.S. Course
     cohort: "49th"
@@ -275,17 +267,3 @@ alumni:
     degree: M.S. Course
     cohort: "49th"
     affiliation: Samsung SDS
-  - name: Miok Im
-    affiliation: TmaxSoft
-  - name: Soojin Kim
-    affiliation: TmaxSoft
-  - name: Youngrak Choi
-    affiliation: Samsung Electronics
-  - name: Taehyun Kim
-    affiliation: CISPA Helmholtz Center for Information Security, Germany
-  - name: Jonghyeon Cho
-    affiliation: Samsung Electronics
-  - name: Dohyun Ryu
-    affiliation: Korea University
-  - name: Hoyoung Yu
-    affiliation: Qualitas Semiconductor

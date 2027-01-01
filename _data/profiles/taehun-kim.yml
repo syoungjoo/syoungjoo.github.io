@@ -10,7 +10,7 @@ sections:
   - heading: Education
     type: timeline
     items:
-      - { period: "Ph.D. (in progress)", desc: "School of Cybersecurity", where: "Korea University" }
+      - { period: "2027.02", desc: "Ph.D., School of Cybersecurity", where: "Korea University" }
     note: "Earlier degrees — TBA."
 
   - heading: Honors & Awards
