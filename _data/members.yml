@@ -197,9 +197,9 @@ alumni:
     cohort: "42nd"
     affiliation: Samsung Research
   - name: Taehun Kim
-    degree: M.S. Course
-    cohort: "41st"
-    affiliation: Korea University
+    degree: Ph.D. Course
+    cohort: "47th"
+    affiliation: Korea University (Postdoc)
   - name: Seungil Noh
     degree: M.S. Course
     cohort: "41st"
@@ -256,10 +256,6 @@ alumni:
     degree: M.S. Course
     cohort: "47th"
     affiliation: PNPSECURE
-  - name: Taehun Kim
-    degree: Ph.D. Course
-    cohort: "47th"
-    affiliation: Korea University (Postdoc)
   - name: Serin Kim
     degree: M.S. Course
     cohort: "49th"
